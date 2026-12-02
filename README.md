@@ -52,6 +52,12 @@ I build web services end to end — Next.js on the front, Node and FastAPI behin
 
 ---
 
+### GitHub contribution streak
+
+[![GitHub contribution streak for Mudabbirarafat](https://streak-stats.demolab.com/?user=Mudabbirarafat&theme=github-dark-blue&hide_border=true&hide_total_contributions=true)](https://github.com/Mudabbirarafat#contribution-graph)
+
+---
+
 ### 🚀 Featured projects
 
 #### 🔎 [scholarly](https://github.com/Mudabbirarafat/scholarly) · [live search](https://scholarly-jet.vercel.app)
