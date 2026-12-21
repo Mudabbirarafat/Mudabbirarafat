@@ -54,7 +54,7 @@ I build web services end to end — Next.js on the front, Node and FastAPI behin
 
 ### GitHub contribution streak
 
-[![GitHub contribution streak for Mudabbirarafat](https://streak-stats.demolab.com/?user=Mudabbirarafat&theme=github-dark-blue&hide_border=true&hide_total_contributions=true)](https://github.com/Mudabbirarafat#contribution-graph)
+[![GitHub contribution streak for Mudabbirarafat](https://streak-stats.demolab.com/?user=Mudabbirarafat&theme=github-dark-blue&hide_border=true&hide_total_contributions=true&mode=daily)](https://github.com/Mudabbirarafat#contribution-graph)
 
 ---
 
@@ -100,7 +100,7 @@ End-to-end pipeline with a typed React dashboard in front of it. npm and OSV ing
 
 An endless runner through a neon city, playable in a browser tab with nothing to install and no account to make. The rendering is the visible part; the decision the rest hangs off is that the game core imports no Three.js at all. It is a world and a step function, and the renderer reads it and decides nothing — which is what lets the physics and the level generator be tested with no canvas and no WebGL to mock.
 
-<sub>32 tests, none of which needs a browser. Physics steps at a fixed 120&nbsp;Hz, so a 144&nbsp;Hz machine plays the same game as a 60&nbsp;Hz one — asserted over 60 seconds of play rather than one frame. Every generated row is checked for a lane you can actually reach from the lane you are in, across 60 seeds and 400 rows: survivable is not the same as reachable. 60fps with bloom, chromatic aberration and a vignette — 16.7&nbsp;ms median against a 17.4&nbsp;ms worst frame over 240 frames. No backend and no database; the high score lives in `localStorage`.</sub>
+<sub>463 tests, none of which needs a browser. Physics steps at a fixed 120&nbsp;Hz, so a 144&nbsp;Hz machine plays the same game as a 60&nbsp;Hz one — asserted over 60 seconds of play rather than one frame. Every generated row is checked for a lane you can actually reach from the lane you are in, across 60 seeds and 400 rows: survivable is not the same as reachable. 60fps with bloom, chromatic aberration and a vignette — 16.7&nbsp;ms median against a 17.4&nbsp;ms worst frame over 240 frames. No backend and no database; the high score lives in `localStorage`.</sub>
 
 #### 🔐 [secure-file-sharing](https://github.com/Mudabbirarafat/secure-file-sharing) · [live API](https://secure-file-sharing-z0x9.onrender.com)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
